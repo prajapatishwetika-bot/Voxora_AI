@@ -1,0 +1,12 @@
+streamlit>=1.40.0
+pandas>=2.2.0
+numpy>=1.26.0
+plotly>=5.24.0
+openpyxl>=3.1.5
+xlrd>=2.0.1
+gTTS>=2.5.4
+google-genai>=1.0.0
+audio-recorder-streamlit>=0.0.10
+SpeechRecognition>=3.10.4
+edge-tts
+deep-translator
