@@ -792,4 +792,4 @@ if st.session_state.uploaded_data is not None:
             st.download_button('Download cleaned CSV',df.to_csv(index=False).encode('utf-8'),'cleaned_data.csv','text/csv')
     except Exception as e: st.error(f'Could not read or analyze this file: {e}')
 
-st.markdown('---'); st.caption('Voxora AI · Multi-engine buildathon MVP · Validate insights before making business decisions.')
+st.markdown('---'); st.caption('Voxora AI · Multi-engine MVP · Validate insights before making business decisions.')
